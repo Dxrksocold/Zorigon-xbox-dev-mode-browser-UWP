@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>uap10.0.19041</TargetFramework>
+    <UseWinUI>false</UseWinUI>
+    <RootNamespace>Zorigon</RootNamespace>
+    <AssemblyName>Zorigon</AssemblyName>
+  </PropertyGroup>
+</Project>
